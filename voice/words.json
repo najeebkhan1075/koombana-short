@@ -1,0 +1,1137 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.132
+ },
+ {
+  "word": "nineteen",
+  "start": 0.172,
+  "end": 0.57
+ },
+ {
+  "word": "twelve,",
+  "start": 0.61,
+  "end": 0.963
+ },
+ {
+  "word": "a",
+  "start": 1.003,
+  "end": 1.091
+ },
+ {
+  "word": "luxury",
+  "start": 1.131,
+  "end": 1.44
+ },
+ {
+  "word": "steamer",
+  "start": 1.48,
+  "end": 1.834
+ },
+ {
+  "word": "sailed",
+  "start": 1.874,
+  "end": 2.183
+ },
+ {
+  "word": "into",
+  "start": 2.223,
+  "end": 2.443
+ },
+ {
+  "word": "a",
+  "start": 2.483,
+  "end": 2.572
+ },
+ {
+  "word": "cyclone",
+  "start": 2.612,
+  "end": 2.965
+ },
+ {
+  "word": "off",
+  "start": 3.005,
+  "end": 3.181
+ },
+ {
+  "word": "Western",
+  "start": 3.221,
+  "end": 3.575
+ },
+ {
+  "word": "Australia,",
+  "start": 3.615,
+  "end": 4.1
+ },
+ {
+  "word": "and",
+  "start": 4.14,
+  "end": 4.317
+ },
+ {
+  "word": "her",
+  "start": 4.357,
+  "end": 4.533
+ },
+ {
+  "word": "wreck",
+  "start": 4.573,
+  "end": 4.838
+ },
+ {
+  "word": "has",
+  "start": 4.878,
+  "end": 5.055
+ },
+ {
+  "word": "never",
+  "start": 5.095,
+  "end": 5.36
+ },
+ {
+  "word": "been",
+  "start": 5.4,
+  "end": 5.621
+ },
+ {
+  "word": "found.",
+  "start": 5.661,
+  "end": 5.97
+ },
+ {
+  "word": "The",
+  "start": 5.97,
+  "end": 6.138
+ },
+ {
+  "word": "Koombana",
+  "start": 6.178,
+  "end": 6.558
+ },
+ {
+  "word": "was",
+  "start": 6.598,
+  "end": 6.767
+ },
+ {
+  "word": "the",
+  "start": 6.807,
+  "end": 6.975
+ },
+ {
+  "word": "pride",
+  "start": 7.015,
+  "end": 7.268
+ },
+ {
+  "word": "of",
+  "start": 7.308,
+  "end": 7.435
+ },
+ {
+  "word": "the",
+  "start": 7.475,
+  "end": 7.644
+ },
+ {
+  "word": "north-west",
+  "start": 7.684,
+  "end": 8.148
+ },
+ {
+  "word": "run,",
+  "start": 8.188,
+  "end": 8.399
+ },
+ {
+  "word": "carrying",
+  "start": 8.439,
+  "end": 8.818
+ },
+ {
+  "word": "mail,",
+  "start": 8.858,
+  "end": 9.111
+ },
+ {
+  "word": "cargo,",
+  "start": 9.151,
+  "end": 9.447
+ },
+ {
+  "word": "pearlers,",
+  "start": 9.487,
+  "end": 9.908
+ },
+ {
+  "word": "and",
+  "start": 9.948,
+  "end": 10.117
+ },
+ {
+  "word": "families",
+  "start": 10.157,
+  "end": 10.537
+ },
+ {
+  "word": "to",
+  "start": 10.577,
+  "end": 10.703
+ },
+ {
+  "word": "Broome.",
+  "start": 10.743,
+  "end": 11.081
+ },
+ {
+  "word": "On",
+  "start": 11.081,
+  "end": 11.208
+ },
+ {
+  "word": "the",
+  "start": 11.248,
+  "end": 11.417
+ },
+ {
+  "word": "twentieth",
+  "start": 11.457,
+  "end": 11.881
+ },
+ {
+  "word": "of",
+  "start": 11.921,
+  "end": 12.048
+ },
+ {
+  "word": "March,",
+  "start": 12.088,
+  "end": 12.385
+ },
+ {
+  "word": "pearl",
+  "start": 12.425,
+  "end": 12.68
+ },
+ {
+  "word": "divers",
+  "start": 12.72,
+  "end": 13.016
+ },
+ {
+  "word": "warned",
+  "start": 13.056,
+  "end": 13.353
+ },
+ {
+  "word": "the",
+  "start": 13.393,
+  "end": 13.563
+ },
+ {
+  "word": "water",
+  "start": 13.603,
+  "end": 13.857
+ },
+ {
+  "word": "below",
+  "start": 13.897,
+  "end": 14.151
+ },
+ {
+  "word": "felt",
+  "start": 14.191,
+  "end": 14.403
+ },
+ {
+  "word": "wrong,",
+  "start": 14.443,
+  "end": 14.74
+ },
+ {
+  "word": "and",
+  "start": 14.78,
+  "end": 14.95
+ },
+ {
+  "word": "luggers",
+  "start": 14.99,
+  "end": 15.329
+ },
+ {
+  "word": "hid",
+  "start": 15.369,
+  "end": 15.539
+ },
+ {
+  "word": "in",
+  "start": 15.579,
+  "end": 15.706
+ },
+ {
+  "word": "mangrove",
+  "start": 15.746,
+  "end": 16.127
+ },
+ {
+  "word": "creeks.",
+  "start": 16.167,
+  "end": 16.506
+ },
+ {
+  "word": "Still,",
+  "start": 16.506,
+  "end": 16.752
+ },
+ {
+  "word": "Captain",
+  "start": 16.792,
+  "end": 17.072
+ },
+ {
+  "word": "Tom",
+  "start": 17.112,
+  "end": 17.252
+ },
+ {
+  "word": "Allen",
+  "start": 17.292,
+  "end": 17.502
+ },
+ {
+  "word": "took",
+  "start": 17.542,
+  "end": 17.717
+ },
+ {
+  "word": "her",
+  "start": 17.757,
+  "end": 17.897
+ },
+ {
+  "word": "out",
+  "start": 17.937,
+  "end": 18.077
+ },
+ {
+  "word": "of",
+  "start": 18.117,
+  "end": 18.222
+ },
+ {
+  "word": "Port",
+  "start": 18.262,
+  "end": 18.437
+ },
+ {
+  "word": "Hedland",
+  "start": 18.477,
+  "end": 18.758
+ },
+ {
+  "word": "with",
+  "start": 18.798,
+  "end": 18.973
+ },
+ {
+  "word": "about",
+  "start": 19.013,
+  "end": 19.223
+ },
+ {
+  "word": "one",
+  "start": 19.263,
+  "end": 19.403
+ },
+ {
+  "word": "hundred",
+  "start": 19.443,
+  "end": 19.723
+ },
+ {
+  "word": "and",
+  "start": 19.763,
+  "end": 19.903
+ },
+ {
+  "word": "fifty",
+  "start": 19.943,
+  "end": 20.153
+ },
+ {
+  "word": "people",
+  "start": 20.193,
+  "end": 20.439
+ },
+ {
+  "word": "aboard.",
+  "start": 20.479,
+  "end": 20.759
+ },
+ {
+  "word": "The",
+  "start": 20.759,
+  "end": 21.008
+ },
+ {
+  "word": "Bullarra",
+  "start": 21.048,
+  "end": 21.61
+ },
+ {
+  "word": "followed",
+  "start": 21.65,
+  "end": 22.211
+ },
+ {
+  "word": "behind.",
+  "start": 22.251,
+  "end": 22.75
+ },
+ {
+  "word": "Hours",
+  "start": 22.75,
+  "end": 23.109
+ },
+ {
+  "word": "later,",
+  "start": 23.149,
+  "end": 23.568
+ },
+ {
+  "word": "both",
+  "start": 23.608,
+  "end": 23.907
+ },
+ {
+  "word": "ships",
+  "start": 23.947,
+  "end": 24.306
+ },
+ {
+  "word": "met",
+  "start": 24.346,
+  "end": 24.586
+ },
+ {
+  "word": "mountainous",
+  "start": 24.626,
+  "end": 25.344
+ },
+ {
+  "word": "seas.",
+  "start": 25.384,
+  "end": 25.743
+ },
+ {
+  "word": "The",
+  "start": 25.743,
+  "end": 25.918
+ },
+ {
+  "word": "Bullarra",
+  "start": 25.958,
+  "end": 26.353
+ },
+ {
+  "word": "passed",
+  "start": 26.393,
+  "end": 26.7
+ },
+ {
+  "word": "through",
+  "start": 26.74,
+  "end": 27.092
+ },
+ {
+  "word": "the",
+  "start": 27.132,
+  "end": 27.307
+ },
+ {
+  "word": "cyclone's",
+  "start": 27.347,
+  "end": 27.786
+ },
+ {
+  "word": "eye,",
+  "start": 27.826,
+  "end": 28.045
+ },
+ {
+  "word": "lost",
+  "start": 28.085,
+  "end": 28.305
+ },
+ {
+  "word": "her",
+  "start": 28.345,
+  "end": 28.52
+ },
+ {
+  "word": "funnel,",
+  "start": 28.56,
+  "end": 28.912
+ },
+ {
+  "word": "and",
+  "start": 28.952,
+  "end": 29.127
+ },
+ {
+  "word": "limped",
+  "start": 29.167,
+  "end": 29.474
+ },
+ {
+  "word": "to",
+  "start": 29.514,
+  "end": 29.646
+ },
+ {
+  "word": "Cossack.",
+  "start": 29.686,
+  "end": 30.081
+ },
+ {
+  "word": "The",
+  "start": 30.081,
+  "end": 30.344
+ },
+ {
+  "word": "Koombana",
+  "start": 30.384,
+  "end": 30.976
+ },
+ {
+  "word": "never",
+  "start": 31.016,
+  "end": 31.411
+ },
+ {
+  "word": "arrived.",
+  "start": 31.451,
+  "end": 32.043
+ },
+ {
+  "word": "Searchers",
+  "start": 32.043,
+  "end": 32.523
+ },
+ {
+  "word": "found",
+  "start": 32.563,
+  "end": 32.851
+ },
+ {
+  "word": "only",
+  "start": 32.891,
+  "end": 33.131
+ },
+ {
+  "word": "a",
+  "start": 33.171,
+  "end": 33.266
+ },
+ {
+  "word": "cabin",
+  "start": 33.306,
+  "end": 33.594
+ },
+ {
+  "word": "door,",
+  "start": 33.634,
+  "end": 33.922
+ },
+ {
+  "word": "a",
+  "start": 33.962,
+  "end": 34.058
+ },
+ {
+  "word": "cushion,",
+  "start": 34.098,
+  "end": 34.53
+ },
+ {
+  "word": "and",
+  "start": 34.57,
+  "end": 34.761
+ },
+ {
+  "word": "boat",
+  "start": 34.801,
+  "end": 35.041
+ },
+ {
+  "word": "boards",
+  "start": 35.081,
+  "end": 35.417
+ },
+ {
+  "word": "near",
+  "start": 35.457,
+  "end": 35.697
+ },
+ {
+  "word": "Bedout",
+  "start": 35.737,
+  "end": 36.072
+ },
+ {
+  "word": "Island.",
+  "start": 36.112,
+  "end": 36.496
+ },
+ {
+  "word": "Luckily,",
+  "start": 36.496,
+  "end": 36.865
+ },
+ {
+  "word": "the",
+  "start": 36.905,
+  "end": 37.069
+ },
+ {
+  "word": "Bullarra",
+  "start": 37.109,
+  "end": 37.477
+ },
+ {
+  "word": "survived",
+  "start": 37.517,
+  "end": 37.886
+ },
+ {
+  "word": "to",
+  "start": 37.926,
+  "end": 38.049
+ },
+ {
+  "word": "tell",
+  "start": 38.089,
+  "end": 38.294
+ },
+ {
+  "word": "how",
+  "start": 38.334,
+  "end": 38.498
+ },
+ {
+  "word": "fierce",
+  "start": 38.538,
+  "end": 38.824
+ },
+ {
+  "word": "the",
+  "start": 38.864,
+  "end": 39.028
+ },
+ {
+  "word": "storm",
+  "start": 39.068,
+  "end": 39.314
+ },
+ {
+  "word": "had",
+  "start": 39.354,
+  "end": 39.518
+ },
+ {
+  "word": "been.",
+  "start": 39.558,
+  "end": 39.804
+ },
+ {
+  "word": "Unluckily,",
+  "start": 39.804,
+  "end": 40.337
+ },
+ {
+  "word": "she",
+  "start": 40.377,
+  "end": 40.57
+ },
+ {
+  "word": "could",
+  "start": 40.61,
+  "end": 40.901
+ },
+ {
+  "word": "not",
+  "start": 40.941,
+  "end": 41.135
+ },
+ {
+  "word": "say",
+  "start": 41.175,
+  "end": 41.369
+ },
+ {
+  "word": "where",
+  "start": 41.409,
+  "end": 41.699
+ },
+ {
+  "word": "the",
+  "start": 41.739,
+  "end": 41.933
+ },
+ {
+  "word": "Koombana",
+  "start": 41.973,
+  "end": 42.409
+ },
+ {
+  "word": "went.",
+  "start": 42.449,
+  "end": 42.74
+ },
+ {
+  "word": "Some",
+  "start": 42.74,
+  "end": 42.935
+ },
+ {
+  "word": "on",
+  "start": 42.975,
+  "end": 43.093
+ },
+ {
+  "word": "the",
+  "start": 43.133,
+  "end": 43.289
+ },
+ {
+  "word": "coast",
+  "start": 43.329,
+  "end": 43.564
+ },
+ {
+  "word": "blamed",
+  "start": 43.604,
+  "end": 43.878
+ },
+ {
+  "word": "partly",
+  "start": 43.918,
+  "end": 44.192
+ },
+ {
+  "word": "filled",
+  "start": 44.232,
+  "end": 44.506
+ },
+ {
+  "word": "ballast",
+  "start": 44.546,
+  "end": 44.86
+ },
+ {
+  "word": "tanks,",
+  "start": 44.9,
+  "end": 45.174
+ },
+ {
+  "word": "needed",
+  "start": 45.214,
+  "end": 45.488
+ },
+ {
+  "word": "to",
+  "start": 45.528,
+  "end": 45.645
+ },
+ {
+  "word": "cross",
+  "start": 45.685,
+  "end": 45.92
+ },
+ {
+  "word": "the",
+  "start": 45.96,
+  "end": 46.117
+ },
+ {
+  "word": "harbour",
+  "start": 46.157,
+  "end": 46.47
+ },
+ {
+  "word": "bar.",
+  "start": 46.51,
+  "end": 46.706
+ },
+ {
+  "word": "Think",
+  "start": 46.706,
+  "end": 46.966
+ },
+ {
+  "word": "of",
+  "start": 47.006,
+  "end": 47.137
+ },
+ {
+  "word": "a",
+  "start": 47.177,
+  "end": 47.263
+ },
+ {
+  "word": "half-full",
+  "start": 47.303,
+  "end": 47.738
+ },
+ {
+  "word": "bottle",
+  "start": 47.778,
+  "end": 48.082
+ },
+ {
+  "word": "in",
+  "start": 48.122,
+  "end": 48.252
+ },
+ {
+  "word": "a",
+  "start": 48.292,
+  "end": 48.379
+ },
+ {
+  "word": "turning",
+  "start": 48.419,
+  "end": 48.767
+ },
+ {
+  "word": "car:",
+  "start": 48.807,
+  "end": 49.024
+ },
+ {
+  "word": "the",
+  "start": 49.064,
+  "end": 49.238
+ },
+ {
+  "word": "water",
+  "start": 49.278,
+  "end": 49.538
+ },
+ {
+  "word": "rushes",
+  "start": 49.578,
+  "end": 49.882
+ },
+ {
+  "word": "sideways,",
+  "start": 49.922,
+  "end": 50.357
+ },
+ {
+  "word": "dragging",
+  "start": 50.397,
+  "end": 50.788
+ },
+ {
+  "word": "its",
+  "start": 50.828,
+  "end": 51.002
+ },
+ {
+  "word": "weight",
+  "start": 51.042,
+  "end": 51.346
+ },
+ {
+  "word": "with",
+  "start": 51.386,
+  "end": 51.603
+ },
+ {
+  "word": "it.",
+  "start": 51.643,
+  "end": 51.817
+ },
+ {
+  "word": "The",
+  "start": 51.817,
+  "end": 51.969
+ },
+ {
+  "word": "court",
+  "start": 52.009,
+  "end": 52.238
+ },
+ {
+  "word": "blamed",
+  "start": 52.278,
+  "end": 52.545
+ },
+ {
+  "word": "the",
+  "start": 52.585,
+  "end": 52.737
+ },
+ {
+  "word": "cyclone",
+  "start": 52.777,
+  "end": 53.083
+ },
+ {
+  "word": "alone,",
+  "start": 53.123,
+  "end": 53.389
+ },
+ {
+  "word": "but",
+  "start": 53.429,
+  "end": 53.582
+ },
+ {
+  "word": "storm",
+  "start": 53.622,
+  "end": 53.851
+ },
+ {
+  "word": "warnings",
+  "start": 53.891,
+  "end": 54.234
+ },
+ {
+  "word": "were",
+  "start": 54.274,
+  "end": 54.465
+ },
+ {
+  "word": "urged",
+  "start": 54.505,
+  "end": 54.734
+ },
+ {
+  "word": "for",
+  "start": 54.774,
+  "end": 54.926
+ },
+ {
+  "word": "north-west",
+  "start": 54.966,
+  "end": 55.386
+ },
+ {
+  "word": "ports,",
+  "start": 55.426,
+  "end": 55.693
+ },
+ {
+  "word": "and",
+  "start": 55.733,
+  "end": 55.885
+ },
+ {
+  "word": "the",
+  "start": 55.925,
+  "end": 56.078
+ },
+ {
+  "word": "state",
+  "start": 56.118,
+  "end": 56.347
+ },
+ {
+  "word": "later",
+  "start": 56.387,
+  "end": 56.615
+ },
+ {
+  "word": "took",
+  "start": 56.655,
+  "end": 56.846
+ },
+ {
+  "word": "over",
+  "start": 56.886,
+  "end": 57.077
+ },
+ {
+  "word": "the",
+  "start": 57.117,
+  "end": 57.269
+ },
+ {
+  "word": "run.",
+  "start": 57.309,
+  "end": 57.5
+ },
+ {
+  "word": "A",
+  "start": 57.5,
+  "end": 57.575
+ },
+ {
+  "word": "possible",
+  "start": 57.615,
+  "end": 57.952
+ },
+ {
+  "word": "wreck",
+  "start": 57.992,
+  "end": 58.216
+ },
+ {
+  "word": "sighted",
+  "start": 58.256,
+  "end": 58.556
+ },
+ {
+  "word": "in",
+  "start": 58.596,
+  "end": 58.708
+ },
+ {
+  "word": "nineteen",
+  "start": 58.748,
+  "end": 59.085
+ },
+ {
+  "word": "seventy-three",
+  "start": 59.125,
+  "end": 59.649
+ },
+ {
+  "word": "was",
+  "start": 59.689,
+  "end": 59.839
+ },
+ {
+  "word": "never",
+  "start": 59.879,
+  "end": 60.103
+ },
+ {
+  "word": "confirmed,",
+  "start": 60.143,
+  "end": 60.555
+ },
+ {
+  "word": "and",
+  "start": 60.595,
+  "end": 60.745
+ },
+ {
+  "word": "searches",
+  "start": 60.785,
+  "end": 61.122
+ },
+ {
+  "word": "still",
+  "start": 61.162,
+  "end": 61.386
+ },
+ {
+  "word": "chase",
+  "start": 61.426,
+  "end": 61.651
+ },
+ {
+  "word": "her",
+  "start": 61.691,
+  "end": 61.841
+ },
+ {
+  "word": "along",
+  "start": 61.881,
+  "end": 62.105
+ },
+ {
+  "word": "the",
+  "start": 62.145,
+  "end": 62.295
+ },
+ {
+  "word": "old",
+  "start": 62.335,
+  "end": 62.485
+ },
+ {
+  "word": "steamer",
+  "start": 62.525,
+  "end": 62.824
+ },
+ {
+  "word": "track.",
+  "start": 62.864,
+  "end": 63.126
+ },
+ {
+  "word": "At",
+  "start": 63.126,
+  "end": 63.247
+ },
+ {
+  "word": "Port",
+  "start": 63.287,
+  "end": 63.49
+ },
+ {
+  "word": "Hedland,",
+  "start": 63.53,
+  "end": 63.893
+ },
+ {
+  "word": "her",
+  "start": 63.933,
+  "end": 64.095
+ },
+ {
+  "word": "exhibition",
+  "start": 64.135,
+  "end": 64.58
+ },
+ {
+  "word": "keeps",
+  "start": 64.62,
+  "end": 64.862
+ },
+ {
+  "word": "their",
+  "start": 64.902,
+  "end": 65.145
+ },
+ {
+  "word": "story,",
+  "start": 65.185,
+  "end": 65.468
+ },
+ {
+  "word": "while",
+  "start": 65.508,
+  "end": 65.75
+ },
+ {
+  "word": "the",
+  "start": 65.79,
+  "end": 65.952
+ },
+ {
+  "word": "sea",
+  "start": 65.992,
+  "end": 66.154
+ },
+ {
+  "word": "keeps",
+  "start": 66.194,
+  "end": 66.436
+ },
+ {
+  "word": "the",
+  "start": 66.476,
+  "end": 66.638
+ },
+ {
+  "word": "ship.",
+  "start": 66.678,
+  "end": 66.921
+ }
+]

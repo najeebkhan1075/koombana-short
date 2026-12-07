@@ -1,0 +1,119 @@
+{
+ "full_duration": 66.9205,
+ "sentence_sum_raw": 69.276041,
+ "scale": 0.9659977538266079,
+ "sentences": [
+  {
+   "sentence": "In nineteen twelve, a luxury steamer sailed into a cyclone off Western Australia, and her wreck has never been found.",
+   "start": 0.0,
+   "end": 5.97,
+   "duration": 5.97,
+   "words": 20
+  },
+  {
+   "sentence": "The Koombana was the pride of the north-west run, carrying mail, cargo, pearlers, and families to Broome.",
+   "start": 5.97,
+   "end": 11.081,
+   "duration": 5.111,
+   "words": 17
+  },
+  {
+   "sentence": "On the twentieth of March, pearl divers warned the water below felt wrong, and luggers hid in mangrove creeks.",
+   "start": 11.081,
+   "end": 16.506,
+   "duration": 5.426,
+   "words": 19
+  },
+  {
+   "sentence": "Still, Captain Tom Allen took her out of Port Hedland with about one hundred and fifty people aboard.",
+   "start": 16.506,
+   "end": 20.759,
+   "duration": 4.252,
+   "words": 18
+  },
+  {
+   "sentence": "The Bullarra followed behind.",
+   "start": 20.759,
+   "end": 22.75,
+   "duration": 1.991,
+   "words": 4
+  },
+  {
+   "sentence": "Hours later, both ships met mountainous seas.",
+   "start": 22.75,
+   "end": 25.743,
+   "duration": 2.993,
+   "words": 7
+  },
+  {
+   "sentence": "The Bullarra passed through the cyclone's eye, lost her funnel, and limped to Cossack.",
+   "start": 25.743,
+   "end": 30.081,
+   "duration": 4.338,
+   "words": 14
+  },
+  {
+   "sentence": "The Koombana never arrived.",
+   "start": 30.081,
+   "end": 32.043,
+   "duration": 1.963,
+   "words": 4
+  },
+  {
+   "sentence": "Searchers found only a cabin door, a cushion, and boat boards near Bedout Island.",
+   "start": 32.043,
+   "end": 36.496,
+   "duration": 4.453,
+   "words": 14
+  },
+  {
+   "sentence": "Luckily, the Bullarra survived to tell how fierce the storm had been.",
+   "start": 36.496,
+   "end": 39.804,
+   "duration": 3.308,
+   "words": 12
+  },
+  {
+   "sentence": "Unluckily, she could not say where the Koombana went.",
+   "start": 39.804,
+   "end": 42.74,
+   "duration": 2.936,
+   "words": 9
+  },
+  {
+   "sentence": "Some on the coast blamed partly filled ballast tanks, needed to cross the harbour bar.",
+   "start": 42.74,
+   "end": 46.706,
+   "duration": 3.966,
+   "words": 15
+  },
+  {
+   "sentence": "Think of a half-full bottle in a turning car: the water rushes sideways, dragging its weight with it.",
+   "start": 46.706,
+   "end": 51.817,
+   "duration": 5.111,
+   "words": 18
+  },
+  {
+   "sentence": "The court blamed the cyclone alone, but storm warnings were urged for north-west ports, and the state later took over the run.",
+   "start": 51.817,
+   "end": 57.5,
+   "duration": 5.683,
+   "words": 22
+  },
+  {
+   "sentence": "A possible wreck sighted in nineteen seventy-three was never confirmed, and searches still chase her along the old steamer track.",
+   "start": 57.5,
+   "end": 63.126,
+   "duration": 5.626,
+   "words": 20
+  },
+  {
+   "sentence": "At Port Hedland, her exhibition keeps their story, while the sea keeps the ship.",
+   "start": 63.126,
+   "end": 66.921,
+   "duration": 3.794,
+   "words": 14
+  }
+ ]
+}

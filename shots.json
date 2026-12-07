@@ -1,0 +1,71 @@
+{
+ "duration_s": 66.921,
+ "flash": [
+  179,
+  183
+ ],
+ "fps": 30,
+ "note": "1 cyclone hook spiral/waves no people, 2 port pride mail/pearlers, 3 divers warning luggers barometer, 4 departure both ships, 5 cyclone Bullarra funnel lost, 6 wreckage search lighthouse, 7 Bullarra funnel-less golden empty sea, 8 ballast tank slosh, 9 half-full bottle car, 10 court storm signal, 11 search plane/sonar/buoys, 12 exhibition memorial lighthouse golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 179
+  },
+  {
+   "id": 2,
+   "a": 179,
+   "b": 332
+  },
+  {
+   "id": 3,
+   "a": 332,
+   "b": 495
+  },
+  {
+   "id": 4,
+   "a": 495,
+   "b": 683
+  },
+  {
+   "id": 5,
+   "a": 683,
+   "b": 902
+  },
+  {
+   "id": 6,
+   "a": 902,
+   "b": 1095
+  },
+  {
+   "id": 7,
+   "a": 1095,
+   "b": 1282
+  },
+  {
+   "id": 8,
+   "a": 1282,
+   "b": 1401
+  },
+  {
+   "id": 9,
+   "a": 1401,
+   "b": 1555
+  },
+  {
+   "id": 10,
+   "a": 1555,
+   "b": 1725
+  },
+  {
+   "id": 11,
+   "a": 1725,
+   "b": 1894
+  },
+  {
+   "id": 12,
+   "a": 1894,
+   "b": 2008
+  }
+ ]
+}
